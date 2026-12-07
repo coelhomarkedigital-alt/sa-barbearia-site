@@ -145,7 +145,7 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 <a class="ghost" href="#servicos">VER SERVIÇOS</a>
 </div>
 <div class="stats a4">
-<div><p class="n">+<span data-count="11">11</span></p><p class="l">ANOS DE CADEIRA</p></div>
+<div><p class="n">+<span data-count="11">11</span></p><p class="l">ANOS DE EXPERIÊNCIA</p></div>
 <div><p class="n">1 dia</p><p class="l">SUA PRÓTESE PRONTA</p></div>
 <div><p class="n">Grátis</p><p class="l">AVALIAÇÃO DA PRÓTESE</p></div>
 </div>
@@ -182,33 +182,26 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 </style>
 <section id="servicos" class="wrap sec">
 <div class="head reveal">
-<div style="flex:1 1 480px"><p class="eyebrow">SERVIÇOS</p><h2 class="serif">Cada serviço, <span class="gold">um ritual.</span></h2></div>
-<p class="d">Do corte do dia a dia à transformação completa. Produtos de qualidade, técnica apurada e o tempo que o seu visual merece.</p>
+<div style="flex:1 1 480px"><p class="eyebrow">SERVIÇOS</p><h2 class="serif">Tudo para o seu visual, <span class="gold">em um só lugar.</span></h2></div>
+<p class="d">Do corte do dia a dia à transformação completa. Produtos de qualidade e técnica apurada em cada atendimento.</p>
 </div>
 <style>
-.ptabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.ptab{min-height:48px;padding:12px 22px;border-radius:6px;border:1px solid rgba(226,162,48,.45);background:transparent;color:#DDD5C4;font:600 12px Montserrat,sans-serif;letter-spacing:.16em;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
-.ptab:hover{border-color:var(--gold);color:var(--ink)}
-.ptab[aria-selected="true"]{background:linear-gradient(180deg,#F9E27A 0%,#F2C24A 30%,#DE9F24 68%,#B8770A 100%);border-color:transparent;color:#17110A;box-shadow:0 8px 22px -12px rgba(238,179,55,.8)}
-.ptab:focus-visible{outline:2px solid #F5CF6A;outline-offset:3px}
-.psub{margin:0 0 20px;color:var(--mute);font-size:14px}
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;animation:pin .5s ease}
-@keyframes pin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.pcard{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 22px;border:1px solid rgba(226,162,48,.28);border-radius:6px;background:linear-gradient(180deg,#120F0A,#0C0B08);text-decoration:none;color:var(--ink);transition:border-color .35s,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-.pcard:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(226,162,48,.6);color:var(--ink)}
-.pcard>span:first-child{flex:1;min-width:0}
-.pcard .pr{flex-shrink:0}
-.pcard .nm{font-size:16px;font-weight:500;color:#EDE6D6;line-height:1.35}
-.pcard .tm{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;color:var(--mute)}
-.pcard .pr{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(226,162,48,.4);border-radius:50%;color:var(--gold2);transition:background .35s,color .35s,border-color .35s}.pcard:hover .pr{background:linear-gradient(180deg,#F9E27A,#DE9F24);border-color:transparent;color:#17110A}
-.pcard .pr small{display:block;font-size:10px;letter-spacing:.12em;color:var(--mute)}
-.pcard .pr b{font-family:Cinzel,serif;font-weight:500;font-size:26px;color:var(--gold2)}
-.pcard .go{position:absolute;right:22px;bottom:6px;font-size:10px;letter-spacing:.16em;color:var(--gold);opacity:0;transition:opacity .3s}
-.pcard:hover .go{opacity:1}
-@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}.pcard{padding:18px}.pcard .pr b{font-size:22px}.pcard .nm{display:block}.ptab{flex:1 1 auto;padding:12px 14px;font-size:11px}}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.scat{position:relative;display:flex;flex-direction:column;padding:32px 28px 28px;border:1px solid rgba(226,162,48,.28);border-radius:6px;background:linear-gradient(180deg,#14110C,#0B0A08);transition:border-color .4s,transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.scat:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 24px 44px -28px rgba(226,162,48,.55)}
+.scat .no{font-family:Cinzel,serif;font-size:13px;letter-spacing:.2em;color:var(--gold)}
+.scat h3{margin:14px 0 0;font-family:Cinzel,serif;font-weight:500;font-size:26px;line-height:1.15;color:var(--ink)}
+.scat .sub{margin:8px 0 0;font-size:14px;color:var(--mute)}
+@media(min-width:601px){.scat .sub{min-height:3em;line-height:1.5}}
+.scat ul{list-style:none;margin:22px 0 26px;padding:0;border-top:1px solid rgba(226,162,48,.2)}
+.scat li{display:flex;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid rgba(226,162,48,.1);font-size:15px;line-height:1.4;color:#E4DCCB}
+.scat li::before{content:'';width:5px;height:5px;transform:rotate(45deg) translateY(-2px);background:var(--gold2);flex-shrink:0}
+.scat .go{margin-top:auto;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:12px;font-weight:600;letter-spacing:.16em;text-decoration:none;color:var(--gold2)}
+.scat .go svg{transition:transform .3s}.scat .go:hover svg{transform:translateX(4px)}
+@media(max-width:1100px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.scat{padding:26px 22px 22px}}
 </style>
-<div class="reveal"><div class="ptabs" role="tablist" aria-label="Categorias de serviços" id="ptabs"></div><p class="psub" id="psub"></p><div class="pgrid" role="tabpanel" id="services" aria-labelledby="ptab0"></div></div>
+<div class="svc reveal" id="services"></div>
 <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <p style="margin:0;color:var(--soft);font-size:15px">Não sabe qual corte escolher? A gente te ajuda na cadeira.</p>
 <a class="btn" href="https://wa.link/19u2v4">AGENDAR MEU HORÁRIO</a>
@@ -505,13 +498,8 @@ const services=[
 const $=id=>document.getElementById(id);
 $('track').innerHTML=styles.concat(styles).map(s=>`<span>${s}</span><i>✦</i>`).join('');
 const order=['Cortes','Barba','Detalhes e cuidados','Química'];const cats2=order.map(n=>services.find(g=>g[0]===n));
-const clock='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
-const arrow='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const showCat=k=>{const[c,sub,rows]=cats2[k];$('ptabs').querySelectorAll('.ptab').forEach((b,i)=>{b.setAttribute('aria-selected',i===k);b.tabIndex=i===k?0:-1});$('services').setAttribute('aria-labelledby','ptab'+k);$('psub').textContent=sub;const g=$('services');g.style.animation='none';g.offsetHeight;g.style.animation='';g.innerHTML=rows.map(([n,t,p,f])=>`<a class="pcard" href="https://wa.link/19u2v4"><span><span class="nm" style="display:block">${n}</span><span class="tm">${clock}${t}</span></span><span class="pr" aria-hidden="true">${arrow}</span></a>`).join('')};
-$('ptabs').innerHTML=cats2.map(([c],i)=>`<button class="ptab" role="tab" id="ptab${i}" aria-controls="services">${c.toUpperCase()}</button>`).join('');
-$('ptabs').addEventListener('click',e=>{const b=e.target.closest('.ptab');if(b)showCat([...$('ptabs').children].indexOf(b))});
-$('ptabs').addEventListener('keydown',e=>{const tabs=[...$('ptabs').children],i=tabs.indexOf(document.activeElement);if(i<0)return;let n=null;if(e.key==='ArrowRight')n=(i+1)%tabs.length;if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;if(n!==null){e.preventDefault();showCat(n);tabs[n].focus()}});
-showCat(0);
+const arrow='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+$('services').innerHTML=cats2.map(([c,sub,rows],i)=>`<article class="scat"><span class="no">0${i+1}</span><h3>${c}</h3><p class="sub">${sub}</p><ul>${rows.map(r=>`<li>${r[0]}</li>`).join('')}</ul><a class="go" href="https://wa.link/19u2v4">AGENDAR ${arrow}</a></article>`).join('');
 const vids=[['p2','PRÓTESE','Prótese capilar','Ele ficou emocionado com o resultado'],['m3','CORTE','Degradê no crespo','Fade com volume no topo'],['b1','BARBA','Barboterapia','Toalha quente e vapor'],['p4','PRÓTESE','Prótese capilar','Você não está velho'],['c3','CORTE','Corte texturizado','Cachos com forma e volume certo'],['p6','PRÓTESE','Prótese capilar','Do boné para um novo estilo'],['m1','CORTE','Middle part','Repartido no meio, com caimento'],['b4','BARBA','Barba desenhada','Alinhada e com contorno marcado'],['b2','BARBA','Barba longa','Modelada e alinhada'],['p3','PRÓTESE','Prótese capilar','Veio de longe pela transformação'],['m2','CORTE','Corte infantil','Estilo de jogador'],['c5','CORTE','Selagem térmica','Do volume ao liso alinhado'],['p5','PRÓTESE','Prótese capilar','Antes e depois, de frente e de costas'],['m5','CORTE','Corte social','Estilo e elegância'],['b3','BARBA','Barba grisalha','Aparada e desenhada'],['p1','PRÓTESE','Prótese capilar','Resultado natural nos grisalhos'],['b5','BARBA','Barba premium','Vapor e acabamento no detalhe'],['c1','CORTE','Corte e barba','Clientes saindo renovados'],['m4','CORTE','Degradê','Na máquina, no detalhe'],['c4','CORTE','Cuidado completo','Corte, tratamento e barba'],['c2','CORTE','Degradê com textura','Do começo ao acabamento']];
 const cats=['TODOS','PRÓTESE','CORTE','BARBA'];
 const play='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
