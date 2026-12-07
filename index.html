@@ -253,7 +253,7 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 </div>
 <style>
 #planos{position:relative;isolation:isolate}
-#planos::before{content:'';position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:linear-gradient(180deg,var(--bg) 0%,rgba(10,9,8,0) 18%,rgba(10,9,8,0) 82%,var(--bg) 100%),linear-gradient(90deg,rgba(10,9,8,.78),rgba(10,9,8,.68) 50%,rgba(10,9,8,.8)),url(protese-bg.jpg) center 30%/cover no-repeat}
+#planos::before{content:'';position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:linear-gradient(180deg,var(--bg) 0%,rgba(10,9,8,0) 18%,rgba(10,9,8,0) 82%,var(--bg) 100%),linear-gradient(90deg,rgba(10,9,8,.78),rgba(10,9,8,.68) 50%,rgba(10,9,8,.8)),url(protese-bg.jpg) center/cover no-repeat}
 @media(max-width:760px){#planos{clip-path:inset(0)}#planos::before{position:fixed;inset:0;background:linear-gradient(180deg,rgba(10,9,8,.7),rgba(10,9,8,.78)),url(protese-bg-m.jpg) center/cover no-repeat,var(--bg)}}
 .plan{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:24px}
