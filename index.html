@@ -252,8 +252,12 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 </div>
 </div>
 <style>
+#planos{position:relative;isolation:isolate}
+#planos::before{content:'';position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:linear-gradient(180deg,var(--bg) 0%,rgba(10,9,8,0) 18%,rgba(10,9,8,0) 82%,var(--bg) 100%),linear-gradient(90deg,rgba(10,9,8,.78),rgba(10,9,8,.68) 50%,rgba(10,9,8,.8)),url(protese-bg.jpg) center 30%/cover no-repeat}
+@media(max-width:760px){#planos{clip-path:inset(0)}#planos::before{position:fixed;inset:0;background:linear-gradient(180deg,rgba(10,9,8,.7),rgba(10,9,8,.78)),url(protese-bg-m.jpg) center/cover no-repeat,var(--bg)}}
+.plan{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:24px}
-.plan{position:relative;border:1px solid rgba(226,162,48,.35);background:linear-gradient(180deg,#14110C,#0B0A08);padding:clamp(28px,3.4vw,44px);transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,box-shadow .5s}
+.plan{position:relative;border:1px solid rgba(226,162,48,.35);background:linear-gradient(180deg,rgba(22,18,12,.8),rgba(11,10,8,.88));padding:clamp(28px,3.4vw,44px);transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .5s,box-shadow .5s}
 .plan:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 30px 60px -30px rgba(226,162,48,.45)}
 .plan h3{margin:0;font-family:Cinzel,serif;font-weight:500;font-size:34px}
 .plan .big{margin:22px 0 0;font-family:Cinzel,serif;font-size:clamp(44px,5vw,58px);line-height:1;white-space:nowrap}
@@ -263,7 +267,7 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 .plan .cred span{font-size:15px;color:var(--soft);white-space:nowrap}
 .pill{display:inline-block;margin-top:14px;border:1px solid rgba(226,162,48,.5);color:var(--gold2);font-size:13px;font-weight:600;padding:8px 14px;white-space:nowrap}
 .extras{margin:16px auto 0;max-width:960px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(226,162,48,.2);border:1px solid rgba(226,162,48,.2)}
-.extras div{background:#0B0A08;padding:22px 26px;display:flex;justify-content:center;align-items:center;gap:12px}
+.extras div{background:rgba(11,10,8,.88);padding:22px 26px;display:flex;justify-content:center;align-items:center;gap:12px}
 .xh{margin:44px 0 0;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .pdesc{margin:10px 0 0;color:var(--soft);font-size:15px}
 .pfeat{list-style:none;margin:24px 0 28px;padding:20px 0 0;border-top:1px solid rgba(226,162,48,.2);display:grid;gap:10px}
@@ -273,7 +277,7 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 @media(max-width:640px){.extras{grid-template-columns:minmax(0,1fr)}}
 .extras b{font-weight:500;color:#E4DCCB}.extras span{font-family:Cinzel,serif;font-size:22px;color:var(--gold2);white-space:nowrap}
 </style>
-<div class="wrap" style="padding-bottom:clamp(80px,10vw,128px)">
+<div id="planos" class="wrap" style="padding-top:clamp(64px,8vw,104px);padding-bottom:clamp(80px,10vw,128px)">
 <div class="reveal" style="text-align:center;margin-bottom:48px"><p class="eyebrow">MODELOS DE PRÓTESE CAPILAR</p><h2 class="serif">Venha ficar <span class="gold">novo de novo.</span></h2></div>
 <div class="plans reveal">
 <article class="plan"><h3>Prótese Micropele</h3><p class="pdesc">Base ultrafina para um acabamento discreto.</p><ul class="pfeat"><li>Aplicada no mesmo dia</li><li>Em até 12x no cartão</li></ul><a class="ghost" href="https://wa.link/19u2v4">QUERO SABER O VALOR</a></article>
