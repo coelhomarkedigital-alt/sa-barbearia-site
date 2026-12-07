@@ -314,6 +314,9 @@ h2{margin:0;font-size:clamp(30px,3.8vw,48px);line-height:1.12;text-wrap:balance}
 </div>
 </section>
 <style>
+#equipe{position:relative;isolation:isolate;overflow:hidden}
+#equipe::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg2) 0%,rgba(15,13,10,0) 14%,rgba(15,13,10,0) 86%,var(--bg2) 100%),linear-gradient(90deg,rgba(15,13,10,.62) 0%,rgba(15,13,10,.7) 30%,rgba(15,13,10,.9) 52%,rgba(15,13,10,.98) 66%,var(--bg2) 100%),url(equipe-bg.jpg) left center/auto 125% no-repeat}
+@media(max-width:900px){#equipe::before{bottom:auto;height:70%;background:linear-gradient(180deg,rgba(15,13,10,.66) 0%,rgba(15,13,10,.76) 55%,var(--bg2) 100%),url(equipe-bg-m.jpg) center top/cover no-repeat}}
 .team{display:flex;flex-wrap:wrap;gap:72px;align-items:center;padding-block:clamp(72px,9vw,120px)}
 .team-text{flex:1 1 420px}
 .team-text .lead{max-width:520px;font-size:17px;margin-top:28px}
